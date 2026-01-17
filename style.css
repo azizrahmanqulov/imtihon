@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.solution:hover{
+    background: #003AAA;
+    color: #FFFFFF;
+}
+
+.aa{
+    display: flex;
+    justify-content: center;
+}
